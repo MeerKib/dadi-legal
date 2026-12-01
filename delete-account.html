@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DADI — Hesap ve Veri Silme / Account & Data Deletion</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --border: #EBE4D8;
+      --primary: #4A6B5D;
+      --danger: #C95B50;
+      --danger-soft: #FDEEEC;
+      --text: #2B2623;
+      --muted: #685F57;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand { font-size: 22px; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+    .lang-btns { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+    h1 { font-size: 23px; margin-bottom: 8px; }
+    h2 { font-size: 17px; color: var(--primary); margin: 22px 0 8px; }
+    p, li { font-size: 14.5px; margin-bottom: 10px; }
+    ol, ul { padding-left: 20px; margin-bottom: 12px; }
+    .warn {
+      background: var(--danger-soft);
+      border: 1px solid #F3CFCB;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      color: var(--danger);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .hidden { display: none; }
+    a { color: var(--primary); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">DADI</div>
+      <div class="lang-btns">
+        <button class="lang-btn active" id="btnTr" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+        <button class="lang-btn" id="btnEn" onclick="setLang('en')">🇬🇧 English</button>
+      </div>
+    </div>
+
+    <!-- TÜRKÇE -->
+    <div id="contentTr">
+      <h1>Hesap ve Veri Silme Talebi</h1>
+      <p><strong>Dadı</strong> (<code>com.dadiapp.dadi</code>) hesabınızı ve ilişkili tüm bebek takip verilerinizi dilediğiniz zaman kalıcı olarak silebilirsiniz.</p>
+
+      <h2>Yöntem 1 — Uygulama İçinden Anında Silme (Önerilen)</h2>
+      <ol>
+        <li>Dadı uygulamasını açın ve hesabınıza giriş yapın.</li>
+        <li><strong>Hesap Ayarları</strong> ekranına (veya Yan Menü'ye) gidin.</li>
+        <li><strong>"Hesabımı ve Verilerimi Sil"</strong> seçeneğine dokunun ve onaylayın.</li>
+      </ol>
+      <p>Onay verdiğiniz anda hesabınız ve tüm verileriniz bekleme süresi olmaksızın <strong>anında ve kalıcı olarak</strong> silinir.</p>
+
+      <h2>Yöntem 2 — Uygulamayı Sildiyseniz E-posta ile Talep</h2>
+      <p>Uygulamaya erişiminiz yoksa kayıtlı e-posta adresinizden <strong>"Hesap Silme Talebi"</strong> konusuyla <a href="mailto:dadiapp.destek@gmail.com">dadiapp.destek@gmail.com</a> adresine yazabilirsiniz. Kimlik doğrulamasının ardından talebiniz en geç <strong>7 iş günü</strong> içinde tamamlanır.</p>
+
+      <h2>Silinen Veriler</h2>
+      <ul>
+        <li>Firebase Authentication kullanıcı hesabınız (e-posta ve kimlik bilgileri)</li>
+        <li>Bebek profili (isim, cinsiyet, doğum tarihi, doğum kilosu)</li>
+        <li>Tüm uyku, emzirme, bez, boy/kilo, ek gıda tadım ve aşı takvimi kayıtları</li>
+        <li>Cihaz üzerindeki yerel kişisel kayıtlar (anılar, sayaçlar, hatırlanan e-posta)</li>
+      </ul>
+
+      <div class="warn">
+        Dikkat: Silinen hesap ve bebek kayıtları geri getirilemez. Silmeden önce dilerseniz "Doktor Ziyareti Raporu (PDF)" özelliğiyle kayıtlarınızın özetini dışa aktarabilirsiniz.
+      </div>
+
+      <p><a href="privacy-policy.html">← Gizlilik Politikasına Dön</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="contentEn" class="hidden">
+      <h1>Account &amp; Data Deletion</h1>
+      <p>You can permanently delete your <strong>Dadı</strong> (<code>com.dadiapp.dadi</code>) account and all associated baby care data at any time.</p>
+
+      <h2>Option 1 — Instant In-App Deletion (Recommended)</h2>
+      <ol>
+        <li>Open the Dadı app and sign in to your account.</li>
+        <li>Go to <strong>Account Settings</strong> (or open the navigation drawer).</li>
+        <li>Tap <strong>"Delete Account &amp; Data"</strong> and confirm.</li>
+      </ol>
+      <p>Your account and all records are deleted <strong>immediately and permanently</strong> with zero retention period.</p>
+
+      <h2>Option 2 — Request via Email</h2>
+      <p>If you have uninstalled the app, email <a href="mailto:dadiapp.destek@gmail.com">dadiapp.destek@gmail.com</a> from your registered email address with the subject <strong>"Account Deletion Request"</strong>. After verifying ownership, we will permanently delete all your data within <strong>7 business days</strong>.</p>
+
+      <h2>Data That Will Be Deleted</h2>
+      <ul>
+        <li>Your Firebase Authentication account (email and credentials)</li>
+        <li>Baby profile (name, gender, birth date, birth weight)</li>
+        <li>All sleep, feeding, diaper, growth, solid food, and vaccination records</li>
+        <li>Local personal data stored on your device (memories, timers, remembered email)</li>
+      </ul>
+
+      <div class="warn">
+        Warning: Account deletion is permanent and cannot be undone. Consider exporting a Doctor Visit PDF Report beforehand if you wish to keep a copy.
+      </div>
+
+      <p><a href="privacy-policy.html">← Back to Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('contentTr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('contentEn').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btnTr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>

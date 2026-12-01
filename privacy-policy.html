@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DADI — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --border: #EBE4D8;
+      --primary: #4A6B5D;
+      --primary-soft: #EAF2ED;
+      --text: #2B2623;
+      --muted: #685F57;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand { font-size: 22px; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+    .lang-btns { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+    h1 { font-size: 24px; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+    h2 { font-size: 17px; color: var(--primary); margin: 24px 0 8px; }
+    p, li { font-size: 14.5px; color: var(--text); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    .callout {
+      background: var(--primary-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 13.5px;
+    }
+    .hidden { display: none; }
+    a { color: var(--primary); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">DADI</div>
+      <div class="lang-btns">
+        <button class="lang-btn active" id="btnTr" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+        <button class="lang-btn" id="btnEn" onclick="setLang('en')">🇬🇧 English</button>
+      </div>
+    </div>
+
+    <!-- TÜRKÇE -->
+    <div id="contentTr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">Son Güncelleme: 30 Kasım 2026 • Uygulama: Dadı (<code>com.dadiapp.dadi</code>)</p>
+
+      <p><strong>Dadı</strong> ("Uygulama"), ebeveynlerin bebeklerinin uyku, beslenme, bez, büyüme, ek gıda ve aşı kayıtlarını güvenle takip etmesi amacıyla geliştirilmiştir. Gizliliğinize ve verilerinizin güvenliğine en üst düzeyde önem veriyoruz.</p>
+
+      <h2>1. Toplanan Veriler</h2>
+      <ul>
+        <li><strong>Hesap Bilgileri:</strong> E-posta adresiniz ve şifreniz (Firebase Authentication üzerinden şifreli olarak doğrulanır; şifreniz açık metin olarak saklanmaz).</li>
+        <li><strong>Bebek Bakım Kayıtları:</strong> İsteğinizle girdiğiniz bebek adı, cinsiyeti, doğum tarihi, opsiyonel doğum kilosu, uyku, emzirme, bez, boy/kilo/baş çevresi, ek gıda tadım ve aşı takvimi kayıtları.</li>
+        <li><strong>Cihaz İçi Veriler:</strong> Anılar haritasına eklediğiniz notlar, aktif uyku/emzirme sayaçları, tema/dil tercihleri ve isteğe bağlı "Beni Hatırla" e-posta tercihi yalnızca cihazınızda (<code>SharedPreferences</code>) saklanır.</li>
+      </ul>
+
+      <h2>2. Verilerin Kullanım Amacı</h2>
+      <p>Verileriniz yalnızca uygulamanın temel özelliklerini sunmak (kayıtları bulutta senkronize etmek, WHO büyüme persentil grafiği, Akıllı Uyku Penceresi ve Doktor Ziyareti PDF raporu oluşturmak) için kullanılır. Verileriniz <strong>kesinlikle satılmaz, reklam amacıyla kullanılmaz ve üçüncü taraflarla pazarlama amaçlı paylaşılmaz.</strong></p>
+
+      <h2>3. Üçüncü Taraf Hizmetler</h2>
+      <ul>
+        <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> Kimlik doğrulama ve kullanıcıya özel şifreli bulut veri depolama için kullanılır. Her kullanıcı yalnızca kendi hesabına ait kayıtlara erişebilir.</li>
+        <li><strong>OpenStreetMap (Nominatim):</strong> Yalnızca Anılar Haritası ekranında konum araması yaptığınızda girdiğiniz arama metni harita koordinatı bulmak için gönderilir; arka planda GPS konumu toplanmaz.</li>
+      </ul>
+
+      <h2>4. Veri Güvenliği ve Saklama Süresi</h2>
+      <p>Tüm bulut iletişimi TLS/HTTPS ile şifrelenir. Verileriniz hesabınız aktif olduğu sürece saklanır. Hesabınızı sildiğinizde tüm bulut ve yerel verileriniz <strong>anında ve kalıcı olarak</strong> silinir.</p>
+
+      <h2>5. Hesap ve Veri Silme Hakkı (KVKK &amp; GDPR)</h2>
+      <p>Uygulama içinden <strong>Hesap Ayarları → Hesabımı ve Verilerimi Sil</strong> veya <strong>Yan Menü → Hesabı Sil</strong> adımlarını izleyerek hesabınızı ve tüm bebek kayıtlarınızı tek tıkla kalıcı olarak silebilirsiniz. Ayrıntılı bilgi için <a href="delete-account.html">Hesap ve Veri Silme Sayfası</a>'nı ziyaret edebilirsiniz.</p>
+
+      <div class="callout">
+        <strong>Tıbbi Bilgilendirme:</strong> Dadı uygulaması yalnızca ebeveyn takip ve bilgilendirme amaçlıdır; tıbbi teşhis, tedavi veya doktor tavsiyesi yerine geçmez. Sağlık konularında mutlaka çocuk doktorunuza danışın.
+      </div>
+
+      <h2>6. Çocukların Gizliliği</h2>
+      <p>Uygulama 18 yaş üstü ebeveynler ve bakım verenler tarafından kullanılmak üzere tasarlanmıştır; 13 yaş altındaki çocuklardan doğrudan kişisel veri toplanmaz.</p>
+
+      <h2>7. İletişim</h2>
+      <p>Gizlilik politikamız veya verilerinizle ilgili sorularınız için bize ulaşabilirsiniz:<br />
+      <strong>E-posta:</strong> <a href="mailto:dadiapp.destek@gmail.com">dadiapp.destek@gmail.com</a></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="contentEn" class="hidden">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last Updated: November 30, 2026 • App: Dadı (<code>com.dadiapp.dadi</code>)</p>
+
+      <p><strong>Dadı</strong> ("the App") is designed to help parents safely track their baby's sleep, feeding, diaper changes, growth, solid food tasting, and vaccination schedule. We take your privacy and data security seriously.</p>
+
+      <h2>1. Data We Collect</h2>
+      <ul>
+        <li><strong>Account Information:</strong> Your email address and password (handled securely via Firebase Authentication; we never store plaintext passwords).</li>
+        <li><strong>Baby Care Records:</strong> Data you voluntarily enter, including baby name, gender, birth date, optional birth weight, sleep logs, feeding logs, diaper logs, growth measurements, solid food logs, and vaccine checklist.</li>
+        <li><strong>On-Device Data:</strong> Memory map notes, active sleep/feeding timers, theme/language preferences, and optional "Remember Me" email preference are stored locally on your device.</li>
+      </ul>
+
+      <h2>2. How We Use Your Data</h2>
+      <p>Your data is used solely to provide core app functionality (cloud sync across sessions, WHO growth percentile charts, Smart Sleep Window calculations, and Doctor Visit PDF reports). We <strong>never sell your data, show targeted ads, or share your data with third parties for marketing.</strong></p>
+
+      <h2>3. Third-Party Services</h2>
+      <ul>
+        <li><strong>Google Firebase (Authentication &amp; Cloud Firestore):</strong> Used for secure user authentication and strictly owner-scoped cloud storage.</li>
+        <li><strong>OpenStreetMap (Nominatim):</strong> Used only when you manually search for a place name in the Memories Map screen; we do not collect background GPS location.</li>
+      </ul>
+
+      <h2>4. Data Security &amp; Retention</h2>
+      <p>All cloud data is encrypted in transit via TLS/HTTPS. Data is retained only while your account remains active. Deleting your account immediately and permanently erases all associated cloud and local records.</p>
+
+      <h2>5. Your Rights &amp; Account Deletion (GDPR &amp; KVKK)</h2>
+      <p>You can permanently delete your account and all baby records anytime inside the app via <strong>Account Settings → Delete Account &amp; Data</strong>. For details or web requests, visit our <a href="delete-account.html">Account &amp; Data Deletion Page</a>.</p>
+
+      <div class="callout">
+        <strong>Medical Disclaimer:</strong> Dadı is an informational tracking tool for parents and does not provide medical advice, diagnosis, or treatment. Always consult your pediatrician regarding your child's health.
+      </div>
+
+      <h2>6. Children's Privacy</h2>
+      <p>The App is intended for use by parents and caregivers aged 18 and older. We do not knowingly collect personal information directly from children under 13.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact:<br />
+      <strong>Email:</strong> <a href="mailto:dadiapp.destek@gmail.com">dadiapp.destek@gmail.com</a></p>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('contentTr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('contentEn').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btnTr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
